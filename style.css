@@ -1,0 +1,39 @@
+body{
+    background-color: bisque;
+}
+
+
+
+
+
+
+
+h1{
+    font-size: 100px;
+    color: black;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2{
+    text-align: center;
+    font-size: 60px;
+    color: maroon;
+}
+
+img{
+     display: block;
+            margin: auto;
+             width: 60%;
+    height: auto;
+}
+
+P{
+    font-size: 80px;
+    color: black;
+    text-align: center;
+}
+
+
